@@ -1,0 +1,4 @@
+step,nodes,edges,nodes_removed_from_previous,edges_removed_from_previous,pct_nodes_kept_from_original,pct_edges_kept_from_original
+Original Dartmouth Facebook network,7694,304076,,,1,1
+Student-only network,4779,176666,2915,127410,0.6211333506628541,0.58099290966732
+Student-only largest connected component,4705,176665,74,1,0.6115154665973486,0.5809896210157987
